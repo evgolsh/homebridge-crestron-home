@@ -1,5 +1,11 @@
 # Change Log
 
+## 1.2.4 (2026-12-22)
+
+* Declare support for Node.js 26: `engines.node` is now
+  `^20.19.0 || ^22.12.0 || ^24.0.0 || ^26.0.0`. Homebridge UI no longer marks the plugin
+  as incompatible when updating to Node 26. No functional changes.
+
 ## 1.2.2 (2026-06-13)
 
 * Thermostats: honor the `temperatureUnits` reported by Crestron (`DeciCelsius`,
